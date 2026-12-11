@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wer kann mitentscheiden? · Inklusion und gesellschaftliche Teilhabe</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6f0;--ink:#172a2b;--green:#124b49;--muted:#465c5b;--line:#cbd6d1;--accent:#ebc47e;--soft:#eaf3ee}
+*{box-sizing:border-box}
+html{scroll-padding-top:8rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.65 system-ui,sans-serif}
+.wrap,main{width:min(100% - 2rem,65rem);margin-inline:auto}
+a{color:#115654;text-underline-offset:.17em}
+:focus-visible{outline:3px solid #a34900;outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-9rem;background:white;padding:.7rem;z-index:5}
+.skip:focus{top:1rem}
+header{background:#123d3c;color:#fff;padding:clamp(2rem,7vw,5.3rem) 0}
+header p{max-width:49rem;margin-bottom:0}
+.kicker,.time{font-size:.92rem;font-weight:700;letter-spacing:.045em}
+.kicker{color:#f7d697}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+h1,h2{font-family:Georgia,serif}
+h1{font-size:clamp(2.4rem,7vw,5.15rem);margin:.35em 0;max-width:16ch}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:.25rem 0 1rem}
+h3{margin:1.6rem 0 .45rem;font-size:1.32rem}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:.38rem 0 .53rem}
+.navlinks{display:flex;gap:.12rem .45rem;flex-wrap:wrap}
+nav a{font-size:.9rem;font-weight:650;padding:.32rem .48rem;min-height:44px;display:inline-flex;align-items:center}
+.progress{display:flex;align-items:center;gap:.65rem;font-size:.85rem;color:var(--muted)}
+progress{width:7rem;accent-color:var(--green)}
+main{padding-block:1.5rem 4rem}
+.panel{padding:clamp(1rem,4vw,2.6rem);background:white;border:1px solid var(--line);border-radius:1rem;margin-bottom:1.3rem}
+.article{max-width:72ch}
+.article p{margin:.65rem 0 1rem}
+.tag{color:#38584f;font-weight:750;font-size:.93rem}
+.scene,.callout,.feedback,.model{background:var(--soft);border-left:4px solid var(--green);padding:.75rem 1rem;margin:.75rem 0 1.15rem}
+.scene{background:#fbf0d9;border-color:#976324}
+label{display:block;font-weight:650;margin-top:.7rem}
+textarea,select,button{font:inherit}
+textarea,select{display:block;width:100%;border:1px solid #637771;color:var(--ink);background:#fff;border-radius:.45rem;padding:.65rem}
+textarea{min-height:5rem;resize:vertical;margin:.25rem 0 .65rem}
+select{min-height:44px}
+button{color:white;background:var(--green);border:1px solid var(--green);border-radius:.5rem;padding:.56rem .9rem;cursor:pointer;min-height:44px}
+button:hover{background:#083331}
+fieldset{border:1px solid var(--line);border-radius:.6rem;padding:.7rem 1rem;margin:1.1rem 0;min-width:0}
+legend{font-weight:750;padding:0 .3rem}
+.feedback:empty{display:none}
+.feedback,.model{margin-bottom:0}
+summary{cursor:pointer;font-weight:700;padding:.5rem 0}
+table{width:100%;border-collapse:collapse;font-size:1rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .45rem;border-bottom:1px solid var(--line)}
+caption{text-align:left;font-weight:bold;margin-bottom:.3rem}
+th:last-child,td:last-child{white-space:nowrap;text-align:right}
+small{font-size:.87rem}
+.sources li{margin:.75rem 0;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:520px){html{scroll-padding-top:10rem}.wrap,main{width:calc(100% - 1rem)}nav a{padding:.17rem .35rem;font-size:.82rem}th,td{font-size:.9rem}}
+@media(print){nav,.skip,button{display:none}.panel{break-inside:auto;border:none;padding:.2rem}header{background:white;color:black;padding:.5rem 0}.kicker{color:black}}
+</style>
+</head>
+<body>
+<a class="skip" href="#einstieg">Zum Lernweg springen</a>
+<header><div class="wrap">
+<p class="kicker">Geschichte und Politische Bildung · 6. Klasse AHS · 90 Minuten</p>
+<h1>Inklusion und gesellschaftliche Teilhabe</h1>
+<p>Wer kann in unserer Gesellschaft mitmachen und mitentscheiden – und welche Regeln, Strukturen und Einstellungen erleichtern oder erschweren das?</p>
+</div></header>
+<nav aria-label="Lernweg"><div class="wrap">
+<div class="navlinks"><a href="#einstieg">Einstieg</a><a href="#lesen">Lesetext</a><a href="#verstehen">Verstehen</a><a href="#faelle">Fälle</a><a href="#urteil">Urteil</a><a href="#abschluss">Abschluss &amp; Export</a><a href="#quellen">Quellen</a></div>
+<div class="progress"><progress id="progress" max="6" value="0" aria-label="Bearbeitete Etappen"></progress><span id="progress-text" aria-live="polite">0 von 6 Etappen bearbeitet</span></div>
+</div></nav>
+<main>
+<noscript><p class="callout">Aktiviere JavaScript im Browser für Rückmeldungen, Fortschritt und Antwortdownload. Lesetext und Arbeitsaufträge bleiben sichtbar.</p></noscript>
+<section class="panel" id="einstieg" data-stage>
+<p class="time">5 Minuten</p><h2>Wer kommt zur Versammlung?</h2>
+<div class="scene" id="scene">
+<p><strong>Fiktive Szene aus einer steirischen Gemeinde.</strong> In Lindenau soll ein leer stehendes Gebäude zum Treffpunkt werden. Die Gemeinde lädt zur ersten Planungssitzung ein. Das Treffen ist um 18 Uhr im Obergeschoß des Gemeindeamts. Es gibt keinen Lift. Die Einladung steht als PDF hinter einem QR-Code. Wer teilnehmen will, muss sich online anmelden. Ein Verein schlägt für spätere Veranstaltungen acht Euro Eintritt vor.</p>
+<p>Mika will als Selbstvertreter das Programm mitplanen. Eva, die einen Elektrorollstuhl benutzt, fragt nach der Breite der Türen. Lena, 15, bringt einen Entwurf für einen Proberaum mit. Ruth schlägt einen anderen Termin vor, weil der letzte Bus in ihren Ortsteil schon vor Sitzungsende fährt. Samira möchte wissen, wie die Gemeinde mit Einwänden umgeht. Der Aushang verspricht, dass alle mitreden dürfen. Wer wird am Ende tatsächlich mit am Tisch sitzen?</p>
+</div>
+<div class="open-task"><label for="erste">Erste Vermutung. Wer kann hier leicht mitmachen, wer hat es schwerer? Begründe mit zwei Details aus der Szene.</label>
+<textarea id="erste"></textarea>
+<button type="button" class="check" aria-expanded="false" aria-controls="model-einstieg">Selbstkontrolle anzeigen</button>
+<p class="feedback attempt" aria-live="polite"></p>
+<p class="model" id="model-einstieg" hidden>Stütze deine Vermutung auf zwei konkrete Details. Zum Beispiel erreicht Eva wegen der Treppe den Raum möglicherweise nicht. Ruth kann wegen der Busverbindung vielleicht nur einen Teil der Sitzung mitverfolgen.</p></div>
+</section>
+<section class="panel" id="lesen" data-stage>
+<p class="time">25 Minuten</p><h2>Wie Teilhabe möglich wird</h2>
+<div class="callout">Lies den Haupttext. Halte anschließend eine Barriere samt Wirkung und eine konkrete Veränderung fest. Die Quellenlinks kannst du für die Arbeit im Unterricht geschlossen lassen.</div>
+<article class="article" id="main-reading">
+<h3>Eine Einladung ist erst der Anfang</h3>
+<p>Die Gemeinde Lindenau hat ihre Einladung veröffentlicht. Damit ist eine formale Möglichkeit zur Teilnahme geschaffen. Für tatsächliche <strong>Teilhabe</strong> braucht es mehr. Teilhabe bedeutet hier, Angebote nutzen, Beziehungen knüpfen, eigene Ideen einbringen und Entscheidungen beeinflussen zu können. Wer im Saal sitzt, aber weder die Unterlagen versteht noch Gelegenheit bekommt, einen Vorschlag zu erläutern, hat Zugang zum Raum und wenig Einfluss auf das Ergebnis.</p>
+<p><strong>Exklusion</strong> bedeutet Ausschluss. Eine Person wird zum Beispiel durch eine Treppe, eine Altersregel oder eine ausschließlich digitale Anmeldung von einem Angebot ausgeschlossen. Bei <strong>Integration</strong> dürfen bisher ausgeschlossene Menschen in ein bestehendes Angebot eintreten. Vieles bleibt dabei wie gehabt. Wenn die Sitzung im Obergeschoß bleibt und Eva einzeln über Video zugeschaltet wird, erhält sie eine zusätzliche Möglichkeit zur Teilnahme. Bei <strong>Inklusion</strong> wird das gemeinsame Angebot von Anfang an für unterschiedliche Menschen geplant. Die Gemeinde wählt etwa einen zugänglichen Saal und legt gemeinsam mit den Teilnehmenden fest, wie Wortmeldungen vor Ort und online in die Beratung einfließen. Diese Begriffe helfen beim Vergleich. Im Alltag können Maßnahmen Merkmale mehrerer Ansätze haben.</p>
+<p><strong>Barrierefreiheit</strong> meint, dass Räume, Wege, Informationen oder Dienste möglichst selbstständig zugänglich und nutzbar sind. Ein verständlicher Aushang baut eine allgemeine Barriere ab. Individuelle Unterstützung kann zusätzlich nötig sein, beispielsweise eine Assistenzperson, die auf Wunsch beim Durchgehen der Tagesordnung hilft. Auch Einstellungen können eine Barriere bilden. Wenn die Sitzungsleitung Jugendliche grundsätzlich für uninformiert hält, hilft ihnen ein Platz im Saal allein wenig.</p>
+<p><span class="tag">Rechtsgrundlage.</span> Die Vereinten Nationen beschlossen 2006 die UN-Behindertenrechtskonvention. Österreich ratifizierte sie 2008. Sie verpflichtet Vertragsstaaten, Menschenrechte und Grundfreiheiten für Menschen mit Behinderungen gleichberechtigt zu verwirklichen. Artikel 9 behandelt den Zugang etwa zu Gebäuden, Verkehr und Information. Artikel 12 verbindet gleiche Anerkennung vor dem Recht mit Zugang zu erforderlicher Unterstützung. Artikel 29 betrifft politische und öffentliche Teilhabe. Die Konvention regelt Rechte von Menschen mit Behinderungen. Unsere Leitfrage richtet den Blick zusätzlich auf weitere Formen von Ausgrenzung. <a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20006062">UN-Behindertenrechtskonvention im RIS</a></p>
+
+<h3>Verständliche Informationen und eigene Entscheidungen</h3>
+<p>Menschen mit <strong>intellektueller Beeinträchtigung</strong>, auch als Menschen mit geistiger Behinderung bezeichnet, können etwa beim Verstehen abstrakter Informationen oder beim Lernen neuer Abläufe Unterstützung benötigen. Wie diese Unterstützung aussieht, ist individuell verschieden. Mika kennt den Ort und möchte einen offenen Spieleabend organisieren. Im Sitzungsentwurf liest er „Vergabe der Räumlichkeiten im Rotationsprinzip“. Seine Frage ist konkret. Wer bekommt den Raum am Freitag und wer entscheidet darüber? Eine verständliche Fassung der Tagesordnung nennt die Wahlmöglichkeiten, erklärt die Folgen und zeigt den Zeitplan an einem Beispiel.</p>
+<p><strong>Unterstützte Entscheidungsfindung</strong> bedeutet, dass eine Person Hilfe bekommt, um die Möglichkeiten zu verstehen, ihren Willen zu bilden und ihn mitzuteilen. Mika wählt, ob und von wem er Unterstützung möchte. Die Person kann mit ihm zwei Terminpläne durchgehen. Die Wahl bleibt bei Mika. Wenn der Verein aus Gewohnheit zuerst seine Begleitung anspricht, beeinflusst diese Gesprächsregel, wessen Stimme in der Sitzung zählt.</p>
+<p><span class="tag">Forschungsbefund.</span> Sheerin und Kolleg:innen werteten 15 qualitative Studien mit insgesamt 246 Erwachsenen mit intellektueller Beeinträchtigung aus. In mehreren Studien erzählten Beteiligte, dass Angehörige oder Fachkräfte Alltagsentscheidungen trafen, ohne ihre Wünsche einzuholen oder zu berücksichtigen. Solche Berichte zeigen, wie Übergehen erlebt wird. Sie liefern keine Häufigkeit für Österreich. <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/jir.70035">Sheerin, Larkin und Dockray, Ergebnisse</a></p>
+<p><span class="tag">Dokumentierte Praxis.</span> Die Universität Innsbruck führt People First Steiermark als Selbstvertretungsgruppe von und für Menschen mit Lernschwierigkeiten an. Manche Gruppen nutzen diese Selbstbezeichnung. <strong>Selbstvertretung</strong> heißt, eigene Anliegen öffentlich zu vertreten. In Lindenau könnte die Gemeinde Selbstvertreter:innen früh einladen, die Unterlagen und die Gesprächsregeln mitzugestalten. Sie können selbst sagen, was verständlich ist und welche Unterstützung sie wählen. <a href="https://bidok.uibk.ac.at/leichtlesen/vernetzung/vertretung.html">bidok, Selbstvertretung</a></p>
+
+<h3>Vom Gehsteig bis zum Mikrofon</h3>
+<p>Eva möchte in der Gemeindeversammlung einen Plan für den Treffpunkt vorstellen. Für ihren Elektrorollstuhl zählen eine geringe Steigung, ausreichend breite Türen und Platz zum Wenden am Tisch. Ein Teilnehmer, der mit Unterarmstützen geht, kann vielleicht einige Stufen bewältigen und braucht bei längeren Wegen Sitzgelegenheiten oder ein Geländer. Eine Person mit eingeschränkter Handbeweglichkeit kann auf ein Onlineformular angewiesen sein, das sich über die Tastatur ausfüllen lässt. Körperliche Behinderung und Mobilitätsbedarf lassen sich daher an einer einzigen Angabe wie „Rampe vorhanden“ kaum ablesen.</p>
+<p><span class="tag">Forschungsbefund.</span> Kapsalis, Jaeger und Hale sichteten 48 begutachtete Studien über öffentliche Stadträume und Mobilitätshilfen. Zu den wiederkehrenden Hindernissen gehörten schlecht nutzbare Wege, Einstiegsrampen, Eingänge und enge Räume. Betroffen waren unter anderem die Bewegungsfreiheit und die Nutzung öffentlicher Verkehrsmittel. Viele der Studien bezogen sich auf Rollstuhlnutzer:innen in Ländern mit hohem Einkommen. Für Lindenau ergibt sich daraus eine Prüfliste, keine Aussage über den Zustand eines konkreten Gebäudes. <a href="https://nottingham-repository.worktribe.com/preview/13176533/Accepted%20Manuscript_KapsalisJaegerHale.pdf#page=3">Kapsalis, Jaeger und Hale, Ergebnisse</a></p>
+<p><span class="tag">Fachliche Deutung.</span> Zugang ergibt sich aus einer ganzen Kette. In Lindenau könnte Eva mit anderen den Weg von der Haltestelle bis zum Mikrofon prüfen und auch die Toilette einbeziehen. Ein Saalwechsel kann rasch helfen. Eine Reparatur der Gehsteigkante wirkt darüber hinaus, etwa für den Weg zur Bücherei. Die Veranstalter:innen könnten genaue Weg- und Raumangaben veröffentlichen, damit Interessierte selbst beurteilen können, ob der Ort für sie passt.</p>
+
+<h3>Was Teilnahme kostet</h3>
+<p><strong>Soziale Marginalisierung</strong> bezeichnet Prozesse, durch die Menschen weniger Zugang zu Ressourcen, öffentlichen Angeboten und Einfluss haben. Wer wenig Geld hat, rechnet bei einer Veranstaltung Eintritt, Fahrt und möglicherweise Kinderbetreuung zusammen. Auch eine kostenlose Sitzung kann durch Fahrtkosten oder unbezahlte Freizeit schwer erreichbar sein. Wer vorübergehend bei anderen unterkommt, hat möglicherweise keine verlässliche Postadresse oder keinen ungestörten Internetzugang. Eine Terminänderung, die nur per E-Mail verschickt wird, kann dann den Kontakt unterbrechen.</p>
+<p><span class="tag">Statistik.</span> In der österreichischen Erhebung EU-SILC 2025 galten 2,9 Prozent der Personen in Privathaushalten als erheblich materiell und sozial benachteiligt. Dafür müssen mindestens sieben von dreizehn festgelegten Dingen aus finanziellen Gründen fehlen. Die Zahl beschreibt die untersuchte Bevölkerung in Privathaushalten. Sie ergibt keine Quote für Menschen ohne Wohnung. <a href="https://www.statistik.at/statistiken/bevoelkerung-und-soziales/einkommen-und-soziale-lage/armut">Statistik Austria, EU-SILC 2025</a></p>
+<p><span class="tag">Dokumentierte Praxis.</span> Der Evaluierungsbericht zum österreichischen Wohnschirm beschreibt <em>Housing First</em>. Menschen erhalten regulären Wohnraum mit eigenem Mietvertrag und können begleitende Unterstützung nutzen. Der Ansatz setzt bei der fehlenden Wohnung an. Laut Bericht vermittelten zwei österreichische Pilotprojekte zwischen 2021 und 2024 insgesamt 945 Wohnungen an über 1.800 Menschen. Das sind Vermittlungszahlen. Für eine Aussage über langfristige Wirkungen bräuchte man zusätzliche Daten. <a href="https://www.sozialministerium.gv.at/dam/jcr%3A60000fc4-b114-45ab-9af1-c4d1088cf9e1/Wohnschirm_Evaluation_Endbericht_2024-12-10_barr.pdf#page=146">Evaluierungsbericht, S. 146</a></p>
+<p>Beim Treffpunkt können kostenlose Teilnahme, mehrere Informationswege und ein unkomplizierter Fahrtkostenzuschuss Hürden senken. Menschen mit unsicherer Wohnsituation können selbst erklären, über welche Stellen oder Kanäle sie zuverlässig erreichbar sind. Wer Unterstützung nutzen will, sollte dafür vor Publikum keine private Lebenslage erklären müssen.</p>
+
+<h3>Mitbestimmung ist eine Frage des Alters und der Regeln</h3>
+<p><span class="tag">Rechtsgrundlage und Gemeindebeispiel.</span> Lena ist 15 und kann einen Vorschlag für den Treffpunkt machen, bevor sie bei einer Nationalratswahl wahlberechtigt ist. Bei solchen Wahlen gilt in Österreich seit der Wahlrechtsreform 2007 das Mindestalter 16. Weitere Voraussetzungen wie die österreichische Staatsbürgerschaft gelten ebenfalls. Die Gemeinde kann Jugendlichen außerdem eine Jugendversammlung, ein Vorschlagsrecht oder Plätze in einer Arbeitsgruppe anbieten. Welche Wirkung das hat, hängt davon ab, wann sie mitreden und ob der Gemeinderat begründet auf ihre Vorschläge antwortet. Schulzeit, Schichtdienst in der Lehre oder fehlende Abendverbindungen machen denselben Termin unterschiedlich erreichbar. <a href="https://www.bundeskanzleramt.gv.at/agenda/jugend/beteiligung-und-engagement/waehlen-mit-16.html">Bundeskanzleramt, Wahlrechtsreform</a></p>
+<p><span class="tag">Forschungsbefund.</span> Wagner, Johann und Kritzinger untersuchten österreichische Befragungsdaten. Bei den unter 18-Jährigen fanden sie keinen Hinweis auf eine geringere Übereinstimmung zwischen der politischen Ausrichtung der Befragten und der von ihnen gewählten Partei als bei älteren Gruppen. Diese Übereinstimmung war das Maß für die Qualität der Wahlentscheidung in der Studie. Der Befund erfasst einen bestimmten Aspekt von Wahlentscheidungen. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4020373/">Wagner, Johann und Kritzinger, Abschnitt 4.3</a></p>
+<p>Ruth organisiert seit Jahren Veranstaltungen und nutzt das Internet täglich. Ihr Problem ist der letzte Bus. Ein anderer älterer Einwohner kann gut zu Fuß zum Gemeindeamt gehen und zieht eine Anmeldung am Schalter vor. Eine Gemeinde kann eine Uhrzeit vor der letzten Busverbindung wählen und Termine telefonisch, persönlich und online anbieten.</p>
+<p><span class="tag">Statistik.</span> Laut Statistik Austria nutzten 2025 in den drei Monaten vor der Befragung 82 Prozent der 65- bis 74-Jährigen und rund 65 Prozent der 75- bis 84-Jährigen das Internet. Die Werte zeigen Unterschiede zwischen den Altersgruppen und eine beträchtliche Nutzung in beiden Gruppen. Wie leicht jemand ein bestimmtes Formular bedienen kann, wurde mit diesen Prozentwerten nicht gemessen. <a href="https://www.statistik.at/fileadmin/announcement/2025/10/20251023IKTHaushalte2025.pdf#page=2">Statistik Austria, IKT-Erhebung 2025</a></p>
+
+<h3>Sprache, Zugehörigkeit und Erfahrungen mit Institutionen</h3>
+<p>Samira spricht im Alltag Deutsch und Arabisch. Sie kennt die Formulierungen im Gemeindeamt erst seit Kurzem und schlägt eine Einladung vor, die das Verfahren erklärt. Wann kann man sprechen? Wer entscheidet am Ende? Wo kann man nachfragen? Welche Sprache jemand braucht oder bevorzugt, lässt sich aus einem Namen oder einer Herkunftsangabe kaum ableiten. Mehrsprachige Kurzinfos, ein verständlicher deutscher Text und bei Bedarf Dolmetschen können unterschiedliche Zugänge eröffnen.</p>
+<p><span class="tag">Forschungsbefund.</span> Evenden und Kolleg:innen sichteten 16 Studien aus 14 europäischen Ländern zur medizinischen Grundversorgung. Unter anderem fanden sie Berichte über fehlende Dolmetschangebote und schwer zugängliche Informationen. Die Studien betreffen den Gesundheitsbereich. Für Lindenau geben sie Anlass, den Zugang zur eigenen Information zu prüfen. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9594485/">Evenden und Kolleg:innen, Ergebnisse der Übersichtsarbeit</a></p>
+<p><strong>Diskriminierung</strong> meint hier Benachteiligung aufgrund eines tatsächlichen oder zugeschriebenen Merkmals. Wer verständlich informiert ist, kann trotzdem abgewertet oder bei Wortmeldungen übergangen werden. <span class="tag">Befragungsbefund.</span> Im Bericht der EU-Grundrechteagentur gaben 64 Prozent der in Österreich befragten Menschen afrikanischer Herkunft an, in den zwölf Monaten vor der Befragung rassistische Diskriminierung erlebt zu haben. Die Zahl bezieht sich auf diese Befragungsgruppe. Unterschiedliche Erfahrungen mit Behörden oder anderen Institutionen können beeinflussen, ob Menschen Vertrauen in eine Einladung haben. Letzteres ist eine fachliche Deutung für den Gemeindefall. <a href="https://fra.europa.eu/de/publication/2023/being-black-eu">EU-Grundrechteagentur, Being Black in the EU</a></p>
+<p><span class="tag">Fachliche Deutung.</span> Samiras Frage nach dem Umgang mit Einwänden betrifft die Regeln der Beteiligung. Die Sitzungsleitung könnte allen dieselbe Redezeit geben, Unterbrechungen stoppen und klar sagen, wo eine Benachteiligung gemeldet werden kann. Wenn eine Person wegen ihres Akzents weniger ernst genommen wird, hilft eine Übersetzung allein kaum. Ein öffentliches Protokoll kann sichtbar machen, welche Vorschläge beraten wurden und wie die Verantwortlichen ihre Entscheidung begründen.</p>
+<h3>Wenn mehrere Hürden zusammenwirken</h3>
+<p>Mehrere Hürden können sich überschneiden. Lena könnte etwa in einem schlecht angebundenen Ortsteil leben und sich ein Taxi nach Sitzungsende nicht leisten können. Eine Onlinebefragung erreicht sie möglicherweise, während die Gruppe im Saal schon über die Raumvergabe verhandelt. Ihre Idee bekommt erst vergleichbare Wirkung, wenn alle Vorschläge vor der Entscheidung zusammengeführt werden. Die Gemeinde könnte den Beratungstermin mit dem Fahrplan abstimmen und schriftliche Beiträge bis zu einer klaren Frist annehmen. Im Protokoll könnten alle Vorschläge mit der jeweiligen Entscheidung stehen. Entscheidend für Lindenau ist die Abfolge. Wer erfährt von der Sitzung, wer kann teilnehmen, wessen Vorschlag wird beraten und wer erfährt, was damit passiert ist?</p>
+</article>
+<div class="open-task"><label for="leseA">Leseauftrag 1 · Notiere eine Barriere und erkläre, was sie erschwert.</label><textarea id="leseA"></textarea>
+<label for="leseB">Leseauftrag 2 · Halte eine konkrete Veränderung fest und erkläre, wie sie wirkt.</label><textarea id="leseB"></textarea>
+<button type="button" class="check" aria-expanded="false" aria-controls="model-lesen">Selbstkontrolle anzeigen</button>
+<p class="feedback attempt" aria-live="polite"></p>
+<p class="model" id="model-lesen" hidden>Du hast eine konkrete Hürde benannt und erklärt, was sie für jemanden schwierig macht. Deine Veränderung setzt bei dieser oder einer anderen beschriebenen Hürde an. Du hast erklärt, welchen Zugang sie eröffnet.</p></div>
+</section>
+<section class="panel" id="verstehen" data-stage>
+<p class="time">15 Minuten</p><h2>Verstehen und belegen</h2>
+<fieldset>
+<legend>1 · Unterstützung und Selbstbestimmung</legend>
+<label for="quiz1">Welche Handlung ist ein Beispiel für unterstützte Entscheidungsfindung?</label>
+<select id="quiz1" data-answer="b" data-explain="Mika kann die Optionen besser einschätzen und entscheidet selbst."><option value="">Antwort wählen</option><option value="a">Die Begleitung stimmt vorsorglich für Mika ab.</option><option value="b">Mika bespricht die Optionen mit einer Person seiner Wahl und stimmt selbst ab.</option><option value="c">Mika erhält die Tagesordnung erst nach der Abstimmung.</option></select>
+<p class="feedback" aria-live="polite" id="quiz1-feedback"></p>
+</fieldset>
+<fieldset>
+<legend>2 · Drei Barrieren, drei passende Maßnahmen</legend>
+<p>Ordne jeweils die Maßnahme zu, die unmittelbar bei der beschriebenen Barriere ansetzt.</p>
+<label for="quiz2">Eva kommt wegen der Treppe nicht zur Sitzung.</label>
+<select id="quiz2" data-match data-answer="saal" data-explain="Der stufenlose Saal beseitigt die beschriebene Zugangshürde am Veranstaltungsort."><option value="">Maßnahme wählen</option></select>
+<p class="feedback" aria-live="polite" id="quiz2-feedback"></p>
+<label for="quiz3">Eintrittskosten verhindern den Besuch des Spieleabends.</label>
+<select id="quiz3" data-match data-answer="eintritt" data-explain="Freier Eintritt beseitigt die genannte Gebühr. Fahrtkosten können weiterhin anfallen."><option value="">Maßnahme wählen</option></select>
+<p class="feedback" aria-live="polite" id="quiz3-feedback"></p>
+<label for="quiz4">Eine Interessierte versteht die Verfahrensregeln in der angebotenen Sprache nicht sicher.</label>
+<select id="quiz4" data-match data-answer="dolmetsch" data-explain="Verständliche Informationen in weiteren Sprachen und Dolmetschen erleichtern Rückfragen und eigene Beiträge."><option value="">Maßnahme wählen</option></select>
+<p class="feedback" aria-live="polite" id="quiz4-feedback"></p>
+</fieldset>
+<fieldset>
+<legend>3 · Aussagen zum Alter prüfen</legend>
+<label for="quiz5">Welche Schlussfolgerung wird durch die IKT-Erhebung 2025 gestützt?</label>
+<select id="quiz5" data-answer="c" data-explain="Die Erhebung vergleicht die Nutzung in einem Zeitraum. Aus ihr lässt sich nicht ablesen, wie leicht jemand ein bestimmtes Formular bedient."><option value="">Antwort wählen</option><option value="a">Alle älteren Menschen brauchen Hilfe bei Onlineformularen.</option><option value="b">Alle Personen, die das Internet nutzen, können jedes Onlineformular ausfüllen.</option><option value="c">Der Anteil mit kürzlicher Internetnutzung war bei den 65- bis 74-Jährigen höher als bei den 75- bis 84-Jährigen.</option></select>
+<p class="feedback" aria-live="polite" id="quiz5-feedback"></p>
+<div class="open-task">
+<label for="befund">Finde den Befund zur Wahlentscheidung der unter 18-Jährigen. Gib ihn in eigenen Worten wieder. Erkläre, was die Studie als Maß verwendet hat, und nenne eine Möglichkeit für Lena, mit 15 vor Ort mitzubestimmen.</label><textarea id="befund"></textarea>
+<button type="button" class="check" aria-expanded="false" aria-controls="model-befund">Selbstkontrolle anzeigen</button>
+<p class="feedback attempt" aria-live="polite"></p>
+<p class="model" id="model-befund" hidden>Die Studie fand bei den jüngsten Befragten keinen Hinweis auf eine schwächere Übereinstimmung ihrer politischen Ausrichtung mit der gewählten Partei. Das war das Maß für die Qualität der Wahlentscheidung. Lena könnte über eine Jugendversammlung einen Vorschlag einbringen. Die Gemeinde könnte zusagen, zu jedem Vorschlag öffentlich Stellung zu nehmen.</p>
+</div>
+</fieldset>
+</section>
+<section class="panel" id="faelle" data-stage>
+<p class="time">25 Minuten</p><h2>Einen Fall vertieft bearbeiten</h2>
+<p>Wähle einen fiktiven Fall. Plane rund 5 Minuten zum Lesen und Nachschlagen, 15 Minuten zum Schreiben und 5 Minuten für die Selbstkontrolle.</p>
+<label for="fallwahl">Dein Fall</label>
+<select id="fallwahl"><option value="">Fall wählen</option><option value="a">A · Die Raumvergabe</option><option value="b">B · Der offene Spieleabend</option><option value="c">C · Die Werkstatt für alle Generationen</option></select>
+<div id="case-a" class="scene case" hidden><h3>A · Die Raumvergabe</h3><p>Mika legt einen Terminplan für seinen Spieleabend vor. Die entscheidende Regel steht in einer langen Vorlage voller Fachbegriffe. Als Mika nachfragt, antwortet der Sitzungsleiter seiner Begleitperson. Eva soll über Video teilnehmen, weil ihr Elektrorollstuhl den Besprechungsraum nicht erreicht. Bei der Abstimmung fällt der Ton aus. Beide schlagen vor, die Raumvergabe bei der nächsten Sitzung neu zu beraten.</p></div>
+<div id="case-b" class="scene case" hidden><h3>B · Der offene Spieleabend</h3><p>Robin übernachtet vorübergehend bei Bekannten und kann acht Euro Eintritt kaum aufbringen. Eine Änderung des Termins erfährt Robin zu spät, weil sie nur an registrierte E-Mail-Adressen ging. Sahar möchte einen Workshop anbieten und bittet um verständlichere Anmeldebedingungen. Ein Vereinsmitglied unterstellt ihr wegen ihres Akzents, sie könne keine Gruppe leiten. Robin und Sahar wollen gemeinsam neue Regeln vorschlagen.</p></div>
+<div id="case-c" class="scene case" hidden><h3>C · Die Werkstatt für alle Generationen</h3><p>Der Gemeinderat bittet Jugendliche um Ideen, hat das Programm aber schon fast beschlossen. Lena kann während der vorgesehenen Sprechstunde wegen der Schule nicht kommen. Ruth möchte die Werkstatt mitorganisieren, muss aber vor dem Ende der Abendsitzung den letzten Bus erreichen. Josef erreicht das Amt zu Fuß und bittet um einen Papierbogen, weil Vorschläge bisher nur online möglich sind. Alle drei möchten erfahren, was aus ihren Ideen wird.</p></div>
+<div class="open-task">
+<label for="fall-barrieren">1 · Benenne mindestens zwei Barrieren. Erkläre für jede, wessen Teilhabe sie wie einschränkt.</label><textarea id="fall-barrieren"></textarea>
+<label for="fall-massnahmen">2 · Schlage zwei konkrete Maßnahmen vor. Wer setzt sie um und welche Hürde fällt damit weg?</label><textarea id="fall-massnahmen"></textarea>
+<label for="fall-prioritaet">3 · Welche Maßnahme würdest du zuerst umsetzen? Begründe mit einem Begriff, Befund oder Beispiel aus dem Haupttext und erläutere den Zusammenhang.</label><textarea id="fall-prioritaet"></textarea>
+<button type="button" class="check" aria-expanded="false" aria-controls="model-fall">Selbstkontrolle anzeigen</button>
+<p class="feedback attempt" aria-live="polite"></p>
+<div class="model" id="model-fall" hidden>
+<p>Prüfe, ob deine Antwort zwei konkrete Situationen, jeweils eine Wirkung und zwei umsetzbare Maßnahmen enthält. Prüfe, ob du deine Reihenfolge mit dem Text begründest.</p>
+<p data-example="a" hidden>Eine mögliche Priorität ist ein Saalwechsel vor der nächsten Abstimmung. Das ermöglicht Eva den Zugang zur gemeinsamen Beratung. Eine zweite Maßnahme ist eine verständliche Vorlage, die Mika mitprüft. Sie soll mit direkter Ansprache und ausreichend Zeit für Rückfragen verbunden sein.</p>
+<p data-example="b" hidden>Ein möglicher erster Schritt ist freier Eintritt, weil die Gebühr Robins Besuch unmittelbar verhindert. Ein zweiter wäre ein verbindliches Verfahren für Workshopvorschläge mit verständlichen Kriterien und begründeter Rückmeldung. Damit lässt sich Sahars Vorschlag am Inhalt prüfen. Die Informationshürde bei Terminänderungen bleibt ein eigener Handlungsbedarf.</p>
+<p data-example="c" hidden>Eine mögliche Priorität ist eine erneute Beratung vor dem Programm­beschluss mit verbindlicher Rückmeldung. Das gibt Lenas Vorschlag eine Chance, das Ergebnis zu beeinflussen. Ergänzend könnte die Gemeinde Vorschläge digital und auf Papier annehmen und Sitzungen mit dem Busfahrplan abstimmen. Entscheidend ist, dass alle Vorschläge rechtzeitig vorliegen.</p>
+</div>
+</div>
+</section>
+<section class="panel" id="urteil" data-stage>
+<p class="time">15 Minuten</p><h2>Welche Maßnahmen soll Lindenau finanzieren?</h2>
+<p>Für die nächste Planungsrunde und den Start des Treffpunkts stehen <strong>2.000 Euro</strong> bereit. Die Gemeinde bietet eine kostenlose Planungssitzung im stufenlos erreichbaren Erdgeschoß an. Sie muss entscheiden, wie sie weitere Barrieren abbaut. Alle Beträge sind fiktive Kosten für diese Runde.</p>
+<table><caption>Maßnahmen und Kosten</caption><thead><tr><th scope="col">Maßnahme</th><th scope="col">Kosten</th></tr></thead><tbody>
+<tr><td>A · Verständliche Einladung mit Selbstvertreter:innen prüfen, Papierfassungen verteilen und Anmeldung auch per Telefon anbieten</td><td>450 €</td></tr>
+<tr><td>B · Rückfahrt mit Kleinbus in zwei Ortsteile, mit reservierbarem Rollstuhlplatz</td><td>900 €</td></tr>
+<tr><td>C · Mehrsprachige Kurzinfo und professionelles Dolmetschen in zwei nach Bedarf gewählten Sprachen</td><td>850 €</td></tr>
+<tr><td>D · Eintritt für die ersten drei Veranstaltungen aus dem Gemeindebudget finanzieren</td><td>1.200 €</td></tr>
+<tr><td>E · Moderierte Jugendrunde und Papierrückmeldungen mit verbindlicher Antwort des Gemeinderats</td><td>600 €</td></tr>
+</tbody></table>
+<div class="open-task">
+<label for="entscheid">Entscheide dich für ein Paket innerhalb des Budgets. Gib die Summe an. Erkläre, wen das Paket erreicht und welche Barrieren es abbaut. Vergleiche es mit einer weiteren realistischen Kombination. Benenne eine verbleibende Hürde und beschreibe, wie die betroffenen Menschen vor der endgültigen Entscheidung mitwirken können.</label>
+<textarea id="entscheid" rows="6"></textarea>
+<button type="button" class="check" aria-expanded="false" aria-controls="model-urteil">Selbstkontrolle anzeigen</button>
+<p class="feedback attempt" aria-live="polite"></p>
+<div class="model" id="model-urteil" hidden>
+<p><strong>Prüfkriterien.</strong> Deine Summe stimmt. Du benennst die Wirkung für konkrete Personen und erklärst einen Vorteil und einen Nachteil gegenüber einem finanzierbaren zweiten Paket. Betroffene können Vorschläge einbringen, solange die Entscheidung noch offen ist.</p>
+<p><strong>Beispiel.</strong> A + B + E kosten 1.950 Euro. Das Paket erleichtert den Zugang zu Informationen, die Heimfahrt und die Mitsprache für Jugendliche. A + D kosten 1.650 Euro und würden zusätzlich den Eintritt für drei Veranstaltungen übernehmen. Dafür fehlt die organisierte Rückfahrt. Wenn die Gemeinde A + B + E erwägt, könnte sie vorab über Jugendzentrum und Beratungsstellen auch Personen mit knappen finanziellen Mitteln einladen, beide Pakete zu beurteilen, und ihre Rückmeldungen vor dem Beschluss dokumentieren.</p>
+</div>
+</div>
+</section>
+<section class="panel" id="abschluss" data-stage>
+<p class="time">5 Minuten</p><h2>Dein Urteil zur Leitfrage</h2>
+<div class="open-task">
+<label for="schluss">Wer kann mitmachen und mitentscheiden? Beantworte die Leitfrage erneut. Vergleiche mit deiner ersten Vermutung und nenne einen Gedanken aus dem Text, der dein Urteil verändert oder präzisiert hat.</label><textarea id="schluss"></textarea>
+<button type="button" class="check" aria-expanded="false" aria-controls="model-schluss">Selbstkontrolle anzeigen</button>
+<p class="feedback attempt" aria-live="polite"></p>
+<p class="model" id="model-schluss" hidden>Deine Antwort nennt mindestens eine Regel, eine Struktur oder eine Einstellung mit konkreter Wirkung. Du erklärst, welcher Gedanke aus dem Text deine erste Vermutung verändert oder genauer gemacht hat.</p>
+</div>
+<h3>Antworten sichern</h3>
+<p>Deine Eingaben bleiben in dieser geöffneten Seite. Lade deine Antworten als Textdatei herunter, bevor du den Tab schließt oder die Seite neu lädst.</p>
+<button type="button" id="download">Antworten als Textdatei herunterladen</button>
+<p id="download-status" aria-live="polite"></p>
+</section>
+<section class="panel sources" id="quellen">
+<h2>Quellen und didaktische Zuordnung</h2>
+<details open><summary>Literatur und Belege</summary>
+<ol>
+<li>Vereinte Nationen (2006). <em>Übereinkommen über die Rechte von Menschen mit Behinderungen</em>. Österreichische Kundmachung BGBl. III Nr. 155/2008, insbesondere Art. 9, 12 und 29. <strong>Im Lerntext</strong> begründet die Konvention Zugänglichkeit, Unterstützung und politische Teilhabe als Rechte. <a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20006062">RIS</a></li>
+<li>Sheerin, James, Larkin, Fionnuala &amp; Dockray, Samantha (2026, online 2025). <em>Perceptions of People With Intellectual Disabilities on Autonomy and Decision-Making in Daily Life: A Systematic Review and Synthesis of Qualitative Studies</em>. Journal of Intellectual Disability Research, 70(3), 225–241. <strong>Im Lerntext</strong> zeigen Erfahrungsberichte, wie Alltagsentscheidungen an Betroffenen vorbeigehen können. <a href="https://doi.org/10.1111/jir.70035">DOI 10.1111/jir.70035</a></li>
+<li>Universität Innsbruck, bidok (o. J.). <em>Selbstvertretung</em>. <strong>Im Lerntext</strong> steht People First Steiermark für organisierte Selbstvertretung. <a href="https://bidok.uibk.ac.at/leichtlesen/vernetzung/vertretung.html">Projektübersicht</a></li>
+<li>Kapsalis, Efthimis, Jaeger, Nils &amp; Hale, Jonathan (2024, online 2022). <em>Disabled-by-design: effects of inaccessible urban public spaces on users of mobility assistive devices – a systematic review</em>. Disability and Rehabilitation: Assistive Technology, 19(3), 604–622. <strong>Im Lerntext</strong> führt der Befund zur Prüfung des gesamten Wegs vom Verkehrsmittel bis in den Veranstaltungsraum. <a href="https://doi.org/10.1080/17483107.2022.2111723">DOI 10.1080/17483107.2022.2111723</a></li>
+<li>Statistik Austria (2026). <em>Armut</em>. Ergebnisse der Erhebung EU-SILC 2025, Revision vom 12. Mai 2026. <strong>Im Lerntext</strong> macht der Indikator die finanzielle Dimension der Teilhabe sichtbar. Die Bezugsgruppe schärft den Blick für die Grenzen der Statistik. <a href="https://www.statistik.at/statistiken/bevoelkerung-und-soziales/einkommen-und-soziale-lage/armut">EU-SILC</a></li>
+<li>More-Hollerweger, Eva, Grünhaus, Christian, Wankat, Katharina, Parsian, Anahita, Pfrendl, Jana, Enengl, Flavia-Elvira &amp; Nguyen, Bich Diem Thy (2024, Fassung vom 10. Juni 2025). <em>Endbericht zur begleitenden Evaluierung des Programms Wohnschirm</em>, S. 146. <strong>Im Lerntext</strong> veranschaulichen die Pilotprojekte, wie ein Programm bei fehlendem Wohnraum ansetzen kann. <a href="https://www.sozialministerium.gv.at/dam/jcr%3A60000fc4-b114-45ab-9af1-c4d1088cf9e1/Wohnschirm_Evaluation_Endbericht_2024-12-10_barr.pdf#page=146">Endbericht</a></li>
+<li>Bundeskanzleramt Österreich (o. J.). <em>Wählen mit 16</em>. <strong>Im Lerntext</strong> zeigt die Reform von 2007, dass Regeln den Kreis der Wahlberechtigten verändern. <a href="https://www.bundeskanzleramt.gv.at/agenda/jugend/beteiligung-und-engagement/waehlen-mit-16.html">Bundeskanzleramt</a></li>
+<li>Wagner, Markus, Johann, David &amp; Kritzinger, Sylvia (2012). <em>Voting at 16: Turnout and the quality of vote choice</em>. Electoral Studies, 31(2), 372–383. <strong>Im Lerntext und in Aufgabe 3</strong> dient die Studie dazu, die Aussagekraft eines konkreten Maßes zu beurteilen. <a href="https://doi.org/10.1016/j.electstud.2012.01.007">DOI 10.1016/j.electstud.2012.01.007</a></li>
+<li>Statistik Austria (2025). <em>Internetnutzung der Altersgruppe 65+ steigt stark</em>. Erhebung zum IKT-Einsatz in Haushalten, 23. Oktober 2025. <strong>Im Lerntext und in Aufgabe 3</strong> zeigen die Altersgruppenwerte, wie stark sich Nutzung innerhalb der älteren Bevölkerung unterscheidet. <a href="https://www.statistik.at/fileadmin/announcement/2025/10/20251023IKTHaushalte2025.pdf#page=2">Erhebung und Tabelle</a></li>
+<li>Evenden, R., Singh, N., Sornalingam, S., Harrington, S. &amp; Paudyal, P. (2022). <em>Language barriers for primary care access in Europe: a systematic review</em>. European Journal of Public Health, 32(Suppl. 3), Konferenzabstract. <strong>Im Lerntext</strong> regt der Befund aus dem Gesundheitsbereich dazu an, Informationswege und Dolmetschangebote einer Gemeinde zu prüfen. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9594485/">Abstract mit Ergebnisabschnitt</a></li>
+<li>European Union Agency for Fundamental Rights (2023). <em>Being Black in the EU: Experiences of people of African descent</em>. <strong>Im Lerntext</strong> macht das Ergebnis für die in Österreich Befragten rassistische Diskriminierung als eigene Barriere sichtbar. <a href="https://fra.europa.eu/de/publication/2023/being-black-eu">Studienbericht</a></li>
+</ol>
+</details>
+</section>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const quizzes = [...document.querySelectorAll('select[data-answer]')];
+const stages = [...document.querySelectorAll('[data-stage]')];
+const caseSelect = byId('fallwahl');
+const caseNotes = new Map();
+const caseFields = ['fall-barrieren', 'fall-massnahmen', 'fall-prioritaet'].map(byId);
+const caseButtons = byId('faelle').querySelector('.open-task');
+let activeCase = '';
+const matchOptions = [
+  ['saal', 'Die Sitzung in einen stufenlos zugänglichen Saal verlegen.'],
+  ['eintritt', 'Den Spieleabend ohne Eintritt anbieten.'],
+  ['dolmetsch', 'Die Regeln mehrsprachig erklären und bei Bedarf dolmetschen.']
+];
+for (const select of document.querySelectorAll('[data-match]')) {
+  for (const [value, label] of matchOptions) select.add(new Option(label, value));
+}
+function updateProgress() {
+  const count = stages.filter(stage => {
+    const fields = [...stage.querySelectorAll('textarea, select')];
+    return fields.every(field => field.value.trim());
+  }).length;
+  byId('progress').value = count;
+  const message = count + ' von 6 Etappen bearbeitet';
+  if (byId('progress-text').textContent !== message) byId('progress-text').textContent = message;
+}
+function updateQuiz(select) {
+  const feedback = byId(select.id + '-feedback');
+  if (!select.value) {
+    feedback.textContent = '';
+    return;
+  }
+  const correct = select.value === select.dataset.answer;
+  feedback.textContent = (correct ? 'Richtig. ' : 'Diese Auswahl passt hier noch nicht. ') + select.dataset.explain;
+}
+function rememberCase() {
+  if (activeCase) caseNotes.set(activeCase, caseFields.map(field => field.value));
+}
+function updateCase() {
+  rememberCase();
+  activeCase = caseSelect.value;
+  const notes = caseNotes.get(activeCase) || [];
+  caseFields.forEach((field, index) => { field.value = notes[index] || ''; });
+  caseButtons.hidden = !activeCase;
+  for (const panel of document.querySelectorAll('.case')) panel.hidden = panel.id !== 'case-' + activeCase;
+  for (const example of document.querySelectorAll('[data-example]')) example.hidden = example.dataset.example !== activeCase;
+  byId('model-fall').hidden = true;
+  const button = byId('faelle').querySelector('.check');
+  button.setAttribute('aria-expanded', 'false');
+  button.textContent = 'Selbstkontrolle anzeigen';
+  caseButtons.querySelector('.attempt').textContent = '';
+}
+for (const button of document.querySelectorAll('.check')) {
+  button.addEventListener('click', () => {
+    const task = button.closest('.open-task');
+    const hint = task.querySelector('.attempt');
+    const model = byId(button.getAttribute('aria-controls'));
+    if (model.hidden && [...task.querySelectorAll('textarea')].some(field => !field.value.trim())) {
+      hint.textContent = 'Schreibe zuerst einen eigenen Antwortversuch in jedes Feld dieser Aufgabe.';
+      return;
+    }
+    hint.textContent = '';
+    model.hidden = !model.hidden;
+    button.setAttribute('aria-expanded', String(!model.hidden));
+    button.textContent = model.hidden ? 'Selbstkontrolle anzeigen' : 'Selbstkontrolle schließen';
+  });
+}
+function exportAnswers() {
+  rememberCase();
+  const lines = ['Inklusion und gesellschaftliche Teilhabe', 'Meine Antworten', ''];
+  for (const stage of stages) {
+    lines.push(stage.querySelector('h2').textContent, '');
+    for (const field of stage.querySelectorAll('textarea, select')) {
+      if (caseFields.includes(field) || field === caseSelect || !field.value.trim()) continue;
+      const label = field.labels[0].textContent;
+      const answer = field.tagName === 'SELECT' ? field.selectedOptions[0].textContent : field.value.trim();
+      lines.push(label, answer, '');
+    }
+    if (stage.id === 'faelle') {
+      for (const [id, notes] of caseNotes) {
+        if (!notes.some(note => note.trim())) continue;
+        lines.push(caseSelect.querySelector('option[value="' + id + '"]').textContent, '');
+        notes.forEach((note, index) => {
+          if (note.trim()) lines.push(caseFields[index].labels[0].textContent, note.trim(), '');
+        });
+      }
+    }
+  }
+  const file = new Blob([lines.join('\r\n')], {type:'text/plain;charset=utf-8'});
+  const url = URL.createObjectURL(file);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'Inklusion_meine_Antworten.txt';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+  byId('download-status').textContent = 'Der Browser hat den Download gestartet.';
+}
+for (const select of quizzes) select.addEventListener('change', () => updateQuiz(select));
+caseSelect.addEventListener('change', updateCase);
+document.querySelector('main').addEventListener('input', updateProgress);
+document.querySelector('main').addEventListener('change', updateProgress);
+byId('download').addEventListener('click', exportAnswers);
+updateCase();
+for (const select of quizzes) updateQuiz(select);
+updateProgress();
+const nav = document.querySelector('nav');
+if ('ResizeObserver' in window) {
+  new ResizeObserver(() => {
+    document.documentElement.style.scrollPaddingTop = (nav.offsetHeight + 12) + 'px';
+  }).observe(nav);
+}
+</script>
+</body>
+</html>
